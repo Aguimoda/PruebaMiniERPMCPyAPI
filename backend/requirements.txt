@@ -1,0 +1,21 @@
+# FastAPI y servidor
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+python-multipart==0.0.9
+
+# Base de datos
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.10
+
+# Cache
+redis==5.2.1
+
+# Semantic search
+sentence-transformers==3.1.1
+numpy==2.1.1
+
+# Seguridad - VERSIONES FIJAS COMPATIBLES
+bcrypt==4.0.1
+passlib==1.7.4
+python-jose[cryptography]==3.3.0
